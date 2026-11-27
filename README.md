@@ -13,3 +13,5 @@ An interactive Power BI sales analytics dashboard styled after Blinkit's signatu
 * **India Shape Map:** Custom geographic state-level view showing Net Sales distribution across India.
 * **Regional Summary Table:** Clean breakdown of Net Sales, Total Profit, and Total Orders by region.
 * **DAX & Formatting:** Custom DAX measures (such as total quantity, profit margin, and average order value), custom weekday sort column logic, Top-N filtering, and visual-level field renaming. 
+
+<img width="1323" height="706" alt="dashboard-1" src="https://github.com/user-attachments/assets/4b4e1402-dfc7-4238-b206-1e1c24798a61" />
